@@ -1,0 +1,214 @@
+body{
+    background-image: linear-gradient(to bottom,#121e27,#121e28);
+    overflow-x: hidden;
+}
+.navv{
+    display: flex;
+    justify-content: space-around;
+    background-color: #121e28;
+    color: white;
+}
+.bay h1{
+    .bungee-regular {
+  font-family: "Bungee", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+}
+.hom span{
+    margin-left: 1vw;
+}
+.hom span a{
+    text-decoration: none;
+    color: white;
+}
+.hello{
+    color: white;
+    margin-top: 5vh;
+    margin-left: 7vw;
+    font-size: 50px;
+}
+.hello b{
+    color: #ed7d71;
+    margin-left: -0.8vw;
+}
+.babs{
+    display: flex;
+    justify-content: space-between;
+}
+.pics{
+    width: 260px;
+    height: 260px;
+    border-radius: 260px;
+    border: 10px solid #fe715c;
+    margin-right: 10vw;
+    margin-top: 7vh;
+    background-image: url(./images/Snapchat-996337550.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.line{
+    height: 0.5vh;
+    width: 10vw;
+    border: 2px solid #ed7d71;
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+    color: white;
+    
+}
+.soft{
+    margin-left: 7vw;
+    font-size: 30px;
+}
+.but-big{
+    display: flex;
+    gap: 1vw;
+    margin-left: 7vw;
+    margin-top: 5vh;
+}
+.but-1{
+    width: 10vw;
+    height: 7vh;
+    background-color: #fe715c;
+    color: white;
+    font-size: 15px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+.but-2{
+    width: 10vw;
+    height: 7vh;
+    background-color: #121e27;
+    border: 2px solid #9e5046;
+    color: white;
+    font-size: 15px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+.pro{
+    width: 100vw;
+    height: 5vh;
+    background-image: linear-gradient( 60deg, #17232d,#f2f2f2);
+    margin-top: 5vh;
+    color: #48494b;
+}
+.pro .lis{
+    display: flex;
+    gap: 12vw;
+    margin-left: 1vw;
+    padding-top: 0.5vw;
+}
+.pro .lis b{
+    text-decoration: none;
+    font-size: 15px;
+    color: #4b494b;
+    cursor: pointer;
+
+}
+.num1{
+    margin-top: 5vh;
+    margin-left: 7vw;
+    display: flex;
+    align-items: center;
+}
+.box2 span{
+    font-size: 15px;
+}
+.box1{
+    width: 2vw;
+    height: 10vh;
+    border: 2px solid #fe715c;
+    border-right: none;
+    border-top: none;
+    border-bottom: none;
+}
+.boxx{
+    flex-direction: column;
+    gap: 10px;
+}
+.pop{
+    width: 10px;
+    height: 10px;
+    border-radius: 10px;
+    background-color: #fe715c;
+    margin-top: 1vh;
+    margin-left: -0.3vw;
+}
+.big-div{
+    display: flex;
+    
+}
+.about{
+    margin-left: -20vw;
+    margin-top: 7vh;
+}
+.about h1{
+    font-size: 35px;
+}
+.about span{
+    font-size: 15px;
+}
+.plus{
+    align-items: center;
+}
+.about-inn div span{
+    font-size: 20px;
+}
+
+@media (max-width:768px) {
+    body{
+        width: 100vw;
+    }
+    .hello{
+        justify-self: center;
+        font-size: 80px;
+    }
+    .dis{
+        justify-content: center;
+        flex-direction: column;
+    }
+    .line{
+        width: 30vw;
+    }
+    .dis,.ade{
+        font-size: 50px;
+    }
+    .soft{
+        justify-self: center;
+        font-size: 50px;
+    }
+    .but-big{
+        justify-self: center;
+    }
+    .but-1{
+        width: 22vw;
+    }
+    .but-2{
+        width: 22vw;
+    }
+    .pro{
+        width: 100vw;
+    }
+    .pro .lis{
+        gap: 9vw;
+    }
+    .babs{
+        flex-direction: column;
+    }
+    .pics{
+        margin-left: 30vw;
+    }
+    .num1{
+        display: none;
+    }
+    .big-div{
+        display: block;
+    }
+    .about{
+        justify-self: center;
+        margin-left: 5vw;
+    }
+}
